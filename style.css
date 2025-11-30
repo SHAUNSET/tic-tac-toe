@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #a8e6ff, #78c4ff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.4s ease;
+}
+
+main {
+    text-align: center;
+    width: 100%;
+}
+
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #073c57;
+    text-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    font-weight: 700;
+    transition: color 0.3s;
+}
+
+.msg-container {
+    margin-bottom: 1rem;
+}
+
+#msg {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #073c57;
+}
+
+.hide {
+    display: none;
+}
+
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    width: 60vmin;
+    height: 60vmin;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5vmin;
+}
+
+
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1.2rem;
+    border: none;
+    font-size: 9vmin;
+    background: #ffffffd9;
+    color: #d62828;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transition: transform 0.18s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box:hover {
+    transform: scale(1.1);
+    background: #fff;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.22);
+}
+
+.box.filled {
+    transform: scale(1.18);
+}
+
+/* ===== BUTTONS ===== */
+#reset-btn, #toggle-theme {
+    padding: 0.9rem 1.4rem;
+    margin-top: 1rem;
+    font-size: 1.1rem;
+    border-radius: 1rem;
+    border: none;
+    cursor: pointer;
+    background: #0e4d67;
+    color: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: background 0.3s ease, transform 0.15s ease;
+}
+
+#reset-btn:hover, 
+#toggle-theme:hover {
+    transform: scale(1.07);
+    background: #126382;
+}
+
+
+.dark {
+    background: linear-gradient(135deg, #0d1b2a, #1b263b);
+}
+
+.dark h1 {
+    color: #e0e1dd;
+}
+
+.dark #msg {
+    color: #e0e1dd;
+}
+
+.dark .box {
+    background: #1e2d44;
+    color: #e0e1dd;
+}
+
+.dark .box:hover {
+    background: #263952;
+}
+
+.dark #reset-btn,
+.dark #toggle-theme {
+    background: #415a77;
+    color: #e0e1dd;
+}
+
+.dark #reset-btn:hover,
+.dark #toggle-theme:hover {
+    background: #4f6a8d;
+}
